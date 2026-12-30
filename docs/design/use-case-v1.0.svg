@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="V1.0 用户登录用例图">
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M 0 0 L 9 5 L 0 10" fill="none" stroke="#34465a" stroke-width="1.2"/></marker></defs>
+  <rect width="900" height="440" fill="#fff"/>
+  <g font-family="Microsoft YaHei, SimSun, sans-serif" fill="#182b3e" font-size="21">
+    <rect x="220" y="30" width="630" height="380" rx="3" fill="#f7f9fc" stroke="#34465a" stroke-width="1.8"/>
+    <text x="535" y="63" text-anchor="middle" font-weight="bold">用户登录验证系统</text>
+    <g stroke="#34465a" stroke-width="2.2" fill="none">
+      <circle cx="102" cy="146" r="17"/>
+      <path d="M102 163v61m-39-43h78m-39 43-29 44m29-44 29 44"/>
+      <path d="M142 181H287"/>
+    </g>
+    <text x="102" y="301" text-anchor="middle">系统用户</text>
+    <g stroke="#365875" stroke-width="1.8" fill="#fff">
+      <ellipse cx="402" cy="181" rx="110" ry="39"/>
+      <ellipse cx="713" cy="113" rx="104" ry="36"/>
+      <ellipse cx="713" cy="230" rx="104" ry="36"/>
+      <ellipse cx="402" cy="340" rx="110" ry="36"/>
+    </g>
+    <text x="402" y="188" text-anchor="middle" font-weight="bold">用户登录</text>
+    <text x="713" y="121" text-anchor="middle">输入合法性校验</text>
+    <text x="713" y="238" text-anchor="middle">账号密码校验</text>
+    <text x="402" y="348" text-anchor="middle">签发访问凭证</text>
+    <g stroke="#34465a" stroke-dasharray="6 5" stroke-width="1.8" fill="none" marker-end="url(#arrow)">
+      <path d="M505 165 L610 125"/><path d="M510 194 L610 214"/>
+      <path d="M402 303 V224"/>
+    </g>
+    <g font-size="15"><text x="548" y="130">«include»</text><text x="545" y="224">«include»</text><text x="416" y="266">«extend» 成功</text></g>
+  </g>
+</svg>

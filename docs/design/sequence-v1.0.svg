@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="650" viewBox="0 0 1050 650" role="img" aria-label="V1.0 登录校验时序图">
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9" fill="none" stroke="#365875" stroke-width="1.2"/></marker></defs>
+  <rect width="1050" height="650" fill="#fff"/>
+  <g font-family="Microsoft YaHei, SimSun, sans-serif" fill="#182b3e" font-size="18">
+    <g stroke="#365875" fill="#edf3fa" stroke-width="1.5">
+      <rect x="45" y="25" width="190" height="49"/><rect x="302" y="25" width="190" height="49"/><rect x="559" y="25" width="190" height="49"/><rect x="816" y="25" width="190" height="49"/>
+    </g>
+    <g font-weight="bold" text-anchor="middle"><text x="140" y="55">用户</text><text x="397" y="55">ConsoleApp</text><text x="654" y="55">LoginService</text><text x="911" y="55">PasswordEncoder</text></g>
+    <g stroke="#7b8997" stroke-width="1.5" stroke-dasharray="6 5"><path d="M140 74V620"/><path d="M397 74V620"/><path d="M654 74V620"/><path d="M911 74V620"/></g>
+    <g stroke="#365875" fill="none" stroke-width="1.6" marker-end="url(#arrow)">
+      <path d="M140 112H397"/><path d="M397 165H654"/><path d="M654 262H911"/>
+      <path d="M911 318H654" stroke-dasharray="6 4"/><path d="M654 384H397" stroke-dasharray="6 4"/><path d="M654 478H397" stroke-dasharray="6 4"/><path d="M397 578H140" stroke-dasharray="6 4"/>
+    </g>
+    <g text-anchor="middle" font-size="17"><text x="268" y="102">输入账号、密码</text><text x="525" y="155">login(username, password)</text><text x="782" y="252">matches(password)</text><text x="782" y="308">密码匹配结果</text><text x="525" y="374">TOKEN-UUID</text><text x="525" y="468">null</text><text x="268" y="568">成功凭证或友好提示</text></g>
+    <g fill="none" stroke="#718397" stroke-width="1.5"><rect x="340" y="196" width="660" height="308"/><path d="M340 432H1000" stroke-dasharray="6 4"/></g>
+    <rect x="340" y="196" width="114" height="26" fill="#dce6f2" stroke="#718397"/>
+    <text x="350" y="215" font-weight="bold" font-size="15">alt</text>
+    <text x="468" y="216" font-size="16">[输入有效且账号存在，密码匹配]</text>
+    <text x="352" y="454" font-size="16">[输入或凭证校验失败]</text>
+  </g>
+</svg>
