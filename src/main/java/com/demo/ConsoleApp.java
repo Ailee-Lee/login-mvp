@@ -8,9 +8,9 @@ public class ConsoleApp {
         try (Scanner scanner = new Scanner(System.in)) {
             System.out.println("用户登录验证 V1.0");
             System.out.print("账号：");
-            String username = scanner.nextLine();
+            String username = scanner.hasNextLine() ? scanner.nextLine() : "";
             System.out.print("密码：");
-            String password = scanner.nextLine();
+            String password = scanner.hasNextLine() ? scanner.nextLine() : "";
             if (username.isBlank()) {
                 System.out.println("请输入账号");
                 return;
