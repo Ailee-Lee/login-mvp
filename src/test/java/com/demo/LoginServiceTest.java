@@ -25,6 +25,15 @@ class LoginServiceTest {
         assertNull(service.login(username, password));
     }
 
+    @Test
+    void requiresBothCredentialPartsToMatch() { // LOGIN-9 回归，TC-002 / TC-004
+        assertAll(
+                () -> assertNull(service.login("admin", "wrongpass")),
+                () -> assertNull(service.login("unknown_user", "password123")),
+                () -> assertNotNull(service.login("admin", "password123"))
+        );
+    }
+
     @ParameterizedTest
     @NullAndEmptySource
     @ValueSource(strings = {" ", "   "})
