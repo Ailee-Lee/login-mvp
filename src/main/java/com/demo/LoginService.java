@@ -10,7 +10,8 @@ public class LoginService {
         if (isInvalid(username, 32) || isInvalid(password, 64)) {
             return null; // AC-3: 非法或空输入
         }
-        if (VALID_USER.equals(username) && PasswordEncoder.matches(password)) {
+        boolean credentialsMatch = VALID_USER.equals(username) && PasswordEncoder.matches(password);
+        if (credentialsMatch) {
             return "TOKEN-" + UUID.randomUUID(); // AC-1
         }
         return null; // AC-2、AC-4: 凭证不匹配
