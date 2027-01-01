@@ -11,7 +11,7 @@ mvn clean verify
 java -cp target/classes com.demo.ConsoleApp
 ```
 
-预置演示账户 `admin`，课堂测试密码 `password123`。这是仅用于实验的公开测试凭证。
+预置演示账户 `admin`，课堂测试密码 `password123`。这是仅用于实验的公开测试凭证。V1.1 运行时需要输入控制台中显示的四位图形字符验证码。连续五次密码错误锁定15分钟，同一次运行内可重复尝试，输入 `q` 退出。
 
 测试结果位于 `target/surefire-reports/`，覆盖率报告位于 `target/site/jacoco/index.html`。
 
@@ -21,4 +21,8 @@ java -cp target/classes com.demo.ConsoleApp
 - [接口契约与时序设计](docs/design/login-v1.0.md)
 - [测试设计与追溯矩阵](docs/test/plan-v1.0.md)
 
-V1.0 完成基本登录验证。后续在独立需求变更和缺陷演练分支中扩展测试，所有远程工作项号以 PingCode 实际生成的编号为准。
+V1.0 完成基本登录验证；LOGIN-9 完成独立的认证缺陷隔离、修复与回归。V1.1 依据批准的 LOGIN-6 增加锁定与验证码。
+
+- [V1.1 需求规格](docs/requirements/v1.1.md)
+- [V1.1 接口、流程及状态转换](docs/design/login-v1.1.md)
+- [V1.1 测试与追溯矩阵](docs/test/plan-v1.1.md)
